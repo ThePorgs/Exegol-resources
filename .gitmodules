@@ -19,9 +19,6 @@
 [submodule "windows/SharpCollection"]
 	path = windows/SharpCollection
 	url = https://github.com/Flangvik/SharpCollection
-[submodule "windows/PrivescCheck"]
-	path = windows/PrivescCheck
-	url = https://github.com/itm4n/PrivescCheck
 [submodule "windows/nishang"]
 	path = windows/nishang
 	url = https://github.com/samratashok/nishang.git
