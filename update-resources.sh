@@ -395,6 +395,13 @@ function add_pyexe() {
   add-to-list "pyexe,https://github.com/manthey/pyexe,Standalone Windows Python 3.7 64 bits executable"
 }
 
+function add_privesccheck() {
+  info "Downloading PrivescCheck"
+  chkfs "./windows/PrivescCheck/"
+  wget -O ./windows/DomainPasswordSpray/PrivescCheck.ps1 "https://github.com/itm4n/PrivescCheck/releases/latest/download/PrivescCheck.ps1"
+  add-to-list "PrivescCheck,https://github.com/itm4n/PrivescCheck/,Privilege Escalation checker for Windows"
+}
+
 # Package dedicated to the download of resources
 function add_resources() {
   add_sysinternals
@@ -425,6 +432,7 @@ function add_resources() {
   add_domainpasswordspray
   add_ligolo-ng
   add_pyexe
+  add_privesccheck
   update_submodules
 }
 
